@@ -1,0 +1,151 @@
+{
+    "Reservations": [
+        {
+            "Groups": [],
+            "Instances": [
+                {
+                    "AmiLaunchIndex": 0,
+                    "ImageId": "ami-0055977a6e828a4f4",
+                    "InstanceId": "i-0ab1b19521c97b46f",
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2026-12-08T04:50:24+00:00",
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "Placement": {
+                        "AvailabilityZone": "us-east-1c",
+                        "GroupName": "",
+                        "Tenancy": "default"
+                    },
+                    "PrivateDnsName": "ip-172-31-30-199.ec2.internal",
+                    "PrivateIpAddress": "172.31.30.199",
+                    "ProductCodes": [],
+                    "PublicDnsName": "ec2-18-206-175-28.compute-1.amazonaws.com",
+                    "PublicIpAddress": "18.206.175.28",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "StateTransitionReason": "",
+                    "SubnetId": "subnet-0293f4ffe96a09563",
+                    "VpcId": "vpc-04ed2f69e812ef3d0",
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/sda1",
+                            "Ebs": {
+                                "AttachTime": "2026-12-08T04:50:25+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-0a6fe784a63592974"
+                            }
+                        }
+                    ],
+                    "ClientToken": "bf45a3fd-78a4-4639-a732-eb7541f1031b",
+                    "EbsOptimized": true,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-18-206-175-28.compute-1.amazonaws.com",
+                                "PublicIp": "18.206.175.28"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-12-08T04:50:24+00:00",
+                                "AttachmentId": "eni-attach-0a0251d655c0cb5a8",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupName": "mongodb",
+                                    "GroupId": "sg-084a4abfbb82d5124"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:fe:19:9c:b1",
+                            "NetworkInterfaceId": "eni-0b4fe1f4b3f9812a6",
+                            "OwnerId": "349311509616",
+                            "PrivateDnsName": "ip-172-31-30-199.ec2.internal",
+                            "PrivateIpAddress": "172.31.30.199",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-18-206-175-28.compute-1.amazonaws.com",
+                                        "PublicIp": "18.206.175.28"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-172-31-30-199.ec2.internal",
+                                    "PrivateIpAddress": "172.31.30.199"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-0293f4ffe96a09563",
+                            "VpcId": "vpc-04ed2f69e812ef3d0",
+                            "InterfaceType": "interface"
+                        }
+                    ],
+                    "RootDeviceName": "/dev/sda1",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupName": "mongodb",
+                            "GroupId": "sg-084a4abfbb82d5124"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "Name",
+                            "Value": "mongodb"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "optional",
+                        "HttpPutResponseHopLimit": 1,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Red Hat Enterprise Linux",
+                    "UsageOperation": "RunInstances:0010",
+                    "UsageOperationUpdateTime": "2026-12-08T04:50:24+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": true,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi"
+                }
+            ],
+            "OwnerId": "349311509616",
+            "ReservationId": "r-0e216b9bac02b3bba"
+        }
+    ]
+}
