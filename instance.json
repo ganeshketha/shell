@@ -6,6 +6,316 @@
                 {
                     "AmiLaunchIndex": 0,
                     "ImageId": "ami-0055977a6e828a4f4",
+                    "InstanceId": "i-05239660752b4efd2",
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2026-12-08T06:26:31+00:00",
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "Placement": {
+                        "AvailabilityZone": "us-east-1c",
+                        "GroupName": "",
+                        "Tenancy": "default"
+                    },
+                    "PrivateDnsName": "ip-172-31-18-82.ec2.internal",
+                    "PrivateIpAddress": "172.31.18.82",
+                    "ProductCodes": [],
+                    "PublicDnsName": "ec2-54-227-50-104.compute-1.amazonaws.com",
+                    "PublicIpAddress": "54.227.50.104",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "StateTransitionReason": "",
+                    "SubnetId": "subnet-0293f4ffe96a09563",
+                    "VpcId": "vpc-04ed2f69e812ef3d0",
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/sda1",
+                            "Ebs": {
+                                "AttachTime": "2026-12-08T06:26:32+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-0dc692e4ab4c4952a"
+                            }
+                        }
+                    ],
+                    "ClientToken": "9db0557e-b288-410b-82b8-0e5835b7ace3",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-54-227-50-104.compute-1.amazonaws.com",
+                                "PublicIp": "54.227.50.104"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-12-08T06:26:31+00:00",
+                                "AttachmentId": "eni-attach-007f77a9204be1324",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupName": "roboshop-common",
+                                    "GroupId": "sg-0cb1a7896529079a5"
+                                },
+                                {
+                                    "GroupName": "catalogue",
+                                    "GroupId": "sg-0bd813aae00ede2ed"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:f0:e1:af:9f",
+                            "NetworkInterfaceId": "eni-03c8c1b6e35b701a3",
+                            "OwnerId": "349311509616",
+                            "PrivateDnsName": "ip-172-31-18-82.ec2.internal",
+                            "PrivateIpAddress": "172.31.18.82",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-54-227-50-104.compute-1.amazonaws.com",
+                                        "PublicIp": "54.227.50.104"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-172-31-18-82.ec2.internal",
+                                    "PrivateIpAddress": "172.31.18.82"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-0293f4ffe96a09563",
+                            "VpcId": "vpc-04ed2f69e812ef3d0",
+                            "InterfaceType": "interface"
+                        }
+                    ],
+                    "RootDeviceName": "/dev/sda1",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupName": "roboshop-common",
+                            "GroupId": "sg-0cb1a7896529079a5"
+                        },
+                        {
+                            "GroupName": "catalogue",
+                            "GroupId": "sg-0bd813aae00ede2ed"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "Name",
+                            "Value": "roboshop-catalogue"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "optional",
+                        "HttpPutResponseHopLimit": 1,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Red Hat Enterprise Linux",
+                    "UsageOperation": "RunInstances:0010",
+                    "UsageOperationUpdateTime": "2026-12-08T06:26:31+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi"
+                }
+            ],
+            "OwnerId": "349311509616",
+            "ReservationId": "r-03445798cc0c2572b"
+        },
+        {
+            "Groups": [],
+            "Instances": [
+                {
+                    "AmiLaunchIndex": 0,
+                    "ImageId": "ami-0055977a6e828a4f4",
+                    "InstanceId": "i-09e3f3557e130d888",
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2026-12-08T06:26:36+00:00",
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "Placement": {
+                        "AvailabilityZone": "us-east-1c",
+                        "GroupName": "",
+                        "Tenancy": "default"
+                    },
+                    "PrivateDnsName": "ip-172-31-22-122.ec2.internal",
+                    "PrivateIpAddress": "172.31.22.122",
+                    "ProductCodes": [],
+                    "PublicDnsName": "ec2-54-234-217-77.compute-1.amazonaws.com",
+                    "PublicIpAddress": "54.234.217.77",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "StateTransitionReason": "",
+                    "SubnetId": "subnet-0293f4ffe96a09563",
+                    "VpcId": "vpc-04ed2f69e812ef3d0",
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/sda1",
+                            "Ebs": {
+                                "AttachTime": "2026-12-08T06:26:37+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-09afd091934f5dd05"
+                            }
+                        }
+                    ],
+                    "ClientToken": "8a53e5c4-28dc-4f90-b0af-811c2d93a431",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-54-234-217-77.compute-1.amazonaws.com",
+                                "PublicIp": "54.234.217.77"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-12-08T06:26:36+00:00",
+                                "AttachmentId": "eni-attach-0cbcb651c264ac81d",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupName": "roboshop-common",
+                                    "GroupId": "sg-0cb1a7896529079a5"
+                                },
+                                {
+                                    "GroupName": "frontend",
+                                    "GroupId": "sg-0abc54c1b6db325e3"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:e5:6a:0c:77",
+                            "NetworkInterfaceId": "eni-00a1cb24cae7e2d90",
+                            "OwnerId": "349311509616",
+                            "PrivateDnsName": "ip-172-31-22-122.ec2.internal",
+                            "PrivateIpAddress": "172.31.22.122",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-54-234-217-77.compute-1.amazonaws.com",
+                                        "PublicIp": "54.234.217.77"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-172-31-22-122.ec2.internal",
+                                    "PrivateIpAddress": "172.31.22.122"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-0293f4ffe96a09563",
+                            "VpcId": "vpc-04ed2f69e812ef3d0",
+                            "InterfaceType": "interface"
+                        }
+                    ],
+                    "RootDeviceName": "/dev/sda1",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupName": "roboshop-common",
+                            "GroupId": "sg-0cb1a7896529079a5"
+                        },
+                        {
+                            "GroupName": "frontend",
+                            "GroupId": "sg-0abc54c1b6db325e3"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "Name",
+                            "Value": "roboshop-frontend"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "optional",
+                        "HttpPutResponseHopLimit": 1,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Red Hat Enterprise Linux",
+                    "UsageOperation": "RunInstances:0010",
+                    "UsageOperationUpdateTime": "2026-12-08T06:26:36+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi"
+                }
+            ],
+            "OwnerId": "349311509616",
+            "ReservationId": "r-07e4761b0841eebba"
+        },
+        {
+            "Groups": [],
+            "Instances": [
+                {
+                    "AmiLaunchIndex": 0,
+                    "ImageId": "ami-0055977a6e828a4f4",
                     "InstanceId": "i-0ab1b19521c97b46f",
                     "InstanceType": "t3.micro",
                     "LaunchTime": "2026-12-08T04:50:24+00:00",
